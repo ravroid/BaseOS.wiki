@@ -1,5 +1,3 @@
-# Installing BaseOS
-
 ### Requirements
 * [Minecraft Forge](http://files.minecraftforge.net/)
 * [ComputerCraft](http://www.computercraft.info/download/)
