@@ -1,7 +1,7 @@
 Welcome to the BaseOS wiki!
 
 ## Getting Started
-* [Installing BaseOS](http://johnny.website/)
+* [Installing BaseOS](https://github.com/ravroid/BaseOS/wiki/Installing-BaseOS)
 * [Basic BaseOS Usage](http://johnny.website/)
 
 ## Command Reference
