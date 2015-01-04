@@ -1,25 +1,24 @@
-#Menus#
 Menus provide an interface for interacting with BaseOS and its programs. Menus contain
 options that perform actions when selected. Typical applications should launch their own
 menu upon initialization that will be used for interaction with the app.
 
 ##Menu Structure##
 A typical menu follows this basic structure:
-`{`
-    `[1] = {`
-        `name = 'Option 1',`
-        `action = function(self) ... end`
-    `},`
-    `[2] = {`
-        `name = 'Option 2',`
-        `action = function(self) ... end`
-    `},`
-    `[3] = {`
-        `name = 'Exit',`
-        `exit = true,`
-        `action = function(self) ... end`
+    `{`
+        `[1] = {`
+            `name = 'Option 1',`
+            `action = function(self) ... end`
+        `},`
+        `[2] = {`
+            `name = 'Option 2',`
+            `action = function(self) ... end`
+        `},`
+        `[3] = {`
+            `name = 'Exit',`
+            `exit = true,`
+            `action = function(self) ... end`
+        `}`
     `}`
-`}`
 
 A menu is represented by a table containing numeric indices which contain data for each
 menu choice.
@@ -48,14 +47,14 @@ chosen.
 To add a custom exit choice to your menu, add a table of choice data containing a
 property `exit` with a value of true. The choice's action should bring the user
 out of the menu in some way.
-`{`
-    `...,`
-    `[4] = {`
-        `name = 'Close',`
-        `exit = true,`
-        `action = function(self) ... end`
+    `{`
+        `...,`
+        `[4] = {`
+            `name = 'Close',`
+            `exit = true,`
+            `action = function(self) ... end`
+        `}`
     `}`
-`}`
 
 ##Choice Coordinates##
 Each time a menu choice is written to the screen, its coordinates are stored in the data
